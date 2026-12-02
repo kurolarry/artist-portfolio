@@ -1,0 +1,44 @@
+name : Deploy react project to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflows_dispatch:
+    - deploy
+    
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code source
+        uses: actions/checkout@v3
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 22
+
+      - run: npm ci
+      - run: npm run build 
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Déployer sur GitHub Pages
+        uses: actions/upload-pages-artifact@v1
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy-to-pages.outputs.page_url }}
+      runs-on: ubuntu-latest
+      steps:
+        - name: Déployer sur GitHub Pages
+          id: deploy-to-pages
+          uses: actions/deploy-pages@v4
