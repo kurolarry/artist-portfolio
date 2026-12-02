@@ -9,7 +9,7 @@ export function Hero() {
             <a href="#gallery" className="btn">Voir ma galerie</a>
         </div>
         <div className="hero-image">
-            <img src="/images/imghero.jpeg" alt="Larry Art" />
+            <img src="public/images/imghero.jpeg" alt="Larry Art" />
         </div>
       </div>
       <br>

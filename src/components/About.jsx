@@ -3,7 +3,7 @@ export function About() {
     <section className="about" id="about">
       <div className="container">
         <div className="about-image">
-          <img src="/images/imgartist.jpeg" alt="Larry" />
+          <img src="public/images/imgartist.jpeg" alt="Larry" />
         </div>
         <div className="about-text">
           <h1>À propos de moi</h1>
