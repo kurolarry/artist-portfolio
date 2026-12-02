@@ -1,9 +1,10 @@
+import imgartist from '../assets/images/imgartist.jpeg';
 export function About() {
   return (
     <section className="about" id="about">
       <div className="container">
         <div className="about-image">
-          <img src="public/images/imgartist.jpeg" alt="Larry" />
+          <img src={imgartist} alt="Larry" />
         </div>
         <div className="about-text">
           <h1>À propos de moi</h1>

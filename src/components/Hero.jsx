@@ -1,3 +1,4 @@
+import imghero from '../assets/images/imghero.jpeg';
 export function Hero() {
   return (
     <section className="hero" id="home">
@@ -9,7 +10,7 @@ export function Hero() {
             <a href="#gallery" className="btn">Voir ma galerie</a>
         </div>
         <div className="hero-image">
-            <img src="public/images/imghero.jpeg" alt="Larry Art" />
+            <img src={imghero} alt="Larry Art" />
         </div>
       </div>
       <br>

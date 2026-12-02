@@ -1,3 +1,14 @@
+import img1 from '../assets/images/img1.jpeg';
+import img2 from '../assets/images/img2.jpeg';
+import img3 from '../assets/images/img3.jpeg';
+import img4 from '../assets/images/img4.jpeg';
+import img5 from '../assets/images/img5.jpeg';
+import img6 from '../assets/images/img6.jpeg';
+import img7 from '../assets/images/img7.jpeg';
+import img8 from '../assets/images/img8.jpeg';
+import img9 from '../assets/images/img9.jpeg';
+import img10 from '../assets/images/img10.jpeg';
+
 export function Gallery() {
   return (
     <section id="gallery" className="gallery-section">
@@ -5,34 +16,34 @@ export function Gallery() {
         <h1>Mes œuvres</h1>
         <div className="gallery">
             <div className="gallery-item">
-                <img src="public/images/img1.jpeg" alt="Œuvre 1" />
+                <img src={img1} alt="Œuvre 1" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img2.jpeg" alt="Œuvre 2" />
+                <img src={img2} alt="Œuvre 2" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img3.jpeg" alt="Œuvre 3" />
+                <img src={img3} alt="Œuvre 3" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img4.jpeg" alt="Œuvre 4" />
+                <img src={img4} alt="Œuvre 4" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img5.jpeg" alt="Œuvre 5" />
+                <img src={img5} alt="Œuvre 5" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img6.jpeg" alt="Œuvre 6" />
+                <img src={img6} alt="Œuvre 6" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img7.jpeg" alt="Œuvre 7" />
+                <img src={img7} alt="Œuvre 7" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img8.jpeg" alt="Œuvre 8" />
+                <img src={img8} alt="Œuvre 8" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img9.jpeg" alt="Œuvre 9" />
+                <img src={img9} alt="Œuvre 9" />
             </div>
             <div className="gallery-item">
-                <img src="public/images/img10.jpeg" alt="Œuvre 10" />
+                <img src={img10} alt="Œuvre 10" />
             </div>
           
           
